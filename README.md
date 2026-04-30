@@ -1,6 +1,6 @@
 ```
 ╔══════════════════════════════════════════════════════════════════╗
-║  ABHISTA ATCHUTUNI  //  AI & DATA ENGINEER  //  San Jose, CA    ║
+║  ABHISTA ATCHUTUNI  //  AI & DATA ENGINEER  //  San Jose, CA     ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
